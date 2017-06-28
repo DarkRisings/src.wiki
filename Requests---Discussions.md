@@ -1,0 +1,1 @@
+This repository can be used as a discussion for coding implementations. Much the same way that you might use the idea board on the game, you can create an issue by clicking "issues" in the top navigation and write your request. The staff can look over them and if we agree to implement your request, it will be moved to projects.
